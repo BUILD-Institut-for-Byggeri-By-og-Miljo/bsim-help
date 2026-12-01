@@ -5,6 +5,10 @@
 
 *Informationer på denne side er primært ment som en dokumentation af de ændringer som er sket med programmet for udviklerne, men kan også bruges til bedre at forstå forskelle i resultatet opnået med forskellige versioner af programmet.*
 
+**8.26.12.1**
+
+*   Vejrdata: *Climate\Danmark_2025.dry* er erstattet af *Climate\Danmark_DRY2025_2026-12-01.dry* uden tidsforskydning. DMI's timeværdier gælder allerede for timen i dansk normaltid, så forskydningen på én time i 8.26.11.18 lagde en ekstra time til. Filen svarer nu til det, BSims EPW-import giver ud fra DMI's EPW-fil. Navnet angiver område, datasæt og konverteringsdato. Eksempelmodellerne bruger den nye fil. *Danmark_2025.dry* følger ikke længere med, så modeller, der bruger den, skal have valgt den nye fil. (resultater)
+
 **8.26.11.25**
 
 *   Tsbi5, relativ fugt: Den relative fugt i resultaterne (udeluft og zoner) regnes nu over vand ved alle temperaturer, som i DMI's og andre vejrdata (WMO-konventionen). Tidligere blev den regnet over is under 0 °C, hvilket gav op til ca. 7 procentpoint for høj relativ fugt i frostvejr. Fugtmodellen regner fortsat over is under 0 °C. (resultater)
@@ -43,7 +47,7 @@
 
 *   Installation: Filer med endelsen *.bsimxml* åbnes i BSim ved dobbeltklik. Eksempelmodellerne i mappen Models er gemt som *.bsimxml*.
 
-*   Vejrdata: Ny vejrfil *Climate\Danmark_2025.dry* med DMI's nutidige referenceår (Referenceår 2025), konverteret fra DMI's EPW-fil med BSims EPW-import. DMI's data er i UTC og er flyttet én time til dansk normaltid som i Be26. Der tages ikke højde for sommertid. Eksempelmodellerne bruger den og standarddatabasen *BSim2011.disdb*, så de kan åbnes og simuleres uden at vælge database eller vejrfil. De eksisterende vejrfiler følger fortsat med, så eksisterende modeller giver samme resultater som før.
+*   Vejrdata: Ny vejrfil *Climate\Danmark_2025.dry* med DMI's nutidige referenceår (Referenceår 2025), konverteret fra DMI's EPW-fil med BSims EPW-import. DMI's data er i UTC og er flyttet én time til dansk normaltid som i Be26 (fjernet igen i 8.26.12.1). Der tages ikke højde for sommertid. Eksempelmodellerne bruger den og standarddatabasen *BSim2011.disdb*, så de kan åbnes og simuleres uden at vælge database eller vejrfil. De eksisterende vejrfiler følger fortsat med, så eksisterende modeller giver samme resultater som før.
 
 *   Vejrdata: Konverteringen af vejrdata skriver ikke længere tilfældige bytes i den ubrugte del af DRY-filens header, så samme kildefil altid giver samme DRY-fil.
 

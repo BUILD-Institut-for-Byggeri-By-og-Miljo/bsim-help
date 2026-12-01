@@ -10,6 +10,10 @@
 
 <br>
 
+**8.26.12.1**
+
+*   Weather data: *Climate\Danmark_2025.dry* has been replaced by *Climate\Danmark_DRY2025_2026-12-01.dry* without a time shift. DMI's hourly values already apply to the hour in Danish normal time, so the one-hour shift in 8.26.11.18 added an extra hour. The file now matches what BSim's EPW import gives from DMI's EPW file. The name gives the area, the dataset and the conversion date. The example models use the new file. *Danmark_2025.dry* is no longer included, so models that use it must have the new file selected. (results)
+
 **8.26.11.25**
 
 *   Tsbi5, relative humidity: The relative humidity in the results (outdoor air and zones) is now calculated over water at all temperatures, as in DMI's and other weather data (the WMO convention). Previously it was calculated over ice below 0 °C, which gave up to about 7 percentage points too high relative humidity in frost. The moisture model still calculates over ice below 0 °C. (results)
@@ -48,7 +52,7 @@
 
 *   Installation: Files with the extension *.bsimxml* open in BSim on a double-click. The example models in the Models folder are saved as *.bsimxml*.
 
-*   Weather data: New weather file *Climate\Danmark_2025.dry* with DMI's present-day reference year (Reference Year 2025), converted from DMI's EPW file with BSim's EPW import. DMI's data are in UTC and have been moved one hour to Danish normal time, as in Be26. Daylight saving time is not taken into account. The example models use it and the standard database *BSim2011.disdb*, so they can be opened and simulated without choosing a database or weather file. The existing weather files are still included, so existing models give the same results as before.
+*   Weather data: New weather file *Climate\Danmark_2025.dry* with DMI's present-day reference year (Reference Year 2025), converted from DMI's EPW file with BSim's EPW import. DMI's data are in UTC and have been moved one hour to Danish normal time, as in Be26 (removed again in 8.26.12.1). Daylight saving time is not taken into account. The example models use it and the standard database *BSim2011.disdb*, so they can be opened and simulated without choosing a database or weather file. The existing weather files are still included, so existing models give the same results as before.
 
 *   Weather data: The weather data conversion no longer writes random bytes in the unused part of the DRY file header, so the same source file always gives the same DRY file.
 
