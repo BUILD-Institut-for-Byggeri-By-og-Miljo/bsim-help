@@ -72,9 +72,19 @@
       if (header.dataset.accordionInit) return;
       header.dataset.accordionInit = '1';
 
+      /* A group is the chapters of one SUMMARY part. A part without a
+         "### heading" (a page that stands on its own, such as the version
+         history at the bottom) has no li.header, so the group also ends where
+         the part number in data-level changes. */
       var siblings = [];
+      var part = null;
       var el = header.nextElementSibling;
       while (el && !el.classList.contains('header')) {
+        if (el.classList.contains('chapter')) {
+          var elPart = (el.getAttribute('data-level') || '').split('.')[0];
+          if (part === null) part = elPart;
+          else if (elPart !== part) break;
+        }
         if (el.tagName === 'LI' && !el.classList.contains('divider')) {
           siblings.push(el);
         }
@@ -115,6 +125,11 @@
         setOpen(header, section, nowOpen);
         writeState(label, nowOpen);
       });
+    });
+
+    /* Chapters left directly under ul.summary are pages without a group. */
+    Array.prototype.forEach.call(summary.querySelectorAll(':scope > li.chapter'), function (li) {
+      li.classList.add('top-level-chapter');
     });
 
     if (!activeLi) activeLi = summary.querySelector('li.chapter.active');

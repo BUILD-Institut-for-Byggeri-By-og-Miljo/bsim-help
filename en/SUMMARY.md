@@ -256,14 +256,6 @@
 
 ----
 
-### Revisions
-
-* [Revisions of BSim](22Revisions/22_01_Revisions_of_BSim.md)
-* [Building model updates](22Revisions/22_02_Building_model_updates.md)
-* [Revisions of the help text](22Revisions/22_03_Revisions_of_the_help_text.md)
-
-----
-
 ### Internet
 
 * [Join the debate and information forum](23Internet/23_01_Join_the_debate_and_information_forum.md)
@@ -370,7 +362,8 @@
 
 ### Miscellaneous
 
-* [Revisions of BSim2000](24Miscellaneous/24_69_Revisions_of_BSim2000.md)
 * [Setting up applications](24Miscellaneous/24_19_Setting_up_applications.md)
 
 ----
+
+* [Version history](22Revisions/22_01_Revisions_of_BSim.md)

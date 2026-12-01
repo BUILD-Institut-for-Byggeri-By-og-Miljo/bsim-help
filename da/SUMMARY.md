@@ -256,14 +256,6 @@
 
 ----
 
-### Revisioner
-
-* [Revisioner af BSim](22Revisions/22_01_Revisions_of_BSim.md)
-* [Opdatering af bygningsmodel](22Revisions/22_02_Building_model_updates.md)
-* [Revisioner af hjælpeteksten](22Revisions/22_03_Revisions_of_the_help_text.md)
-
-----
-
 ### Internet
 
 * [Tilmelding til debatforum](23Internet/23_01_Join_the_debate_and_information_forum.md)
@@ -370,7 +362,8 @@
 
 ### Diverse
 
-* [Tidligere revisioner i BSim](24Miscellaneous/24_69_Revisions_of_BSim2000.md)
 * [Opsætning af applikationer](24Miscellaneous/24_19_Setting_up_applications.md)
 
 ----
+
+* [Versionshistorik](22Revisions/22_01_Revisions_of_BSim.md)
