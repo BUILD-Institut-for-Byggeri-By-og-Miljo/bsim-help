@@ -14,6 +14,8 @@
 
 *   Weather data: *Climate\Danmark_2025.dry* has been replaced by *Climate\Danmark_DRY2025_2026-12-01.dry* without a time shift. DMI's hourly values already apply to the hour in Danish normal time, so the one-hour shift in 8.26.11.18 added an extra hour. The file now matches what BSim's EPW import gives from DMI's EPW file. The name gives the area, the dataset and the conversion date. The example models use the new file. *Danmark_2025.dry* is no longer included, so models that use it must have the new file selected. (results)
 
+*   SimView: *Reg. System Time Step* in the simulation options is greyed out. The setting has had no effect since 2011.
+
 **8.26.11.25**
 
 *   Tsbi5, relative humidity: The relative humidity in the results (outdoor air and zones) is now calculated over water at all temperatures, as in DMI's and other weather data (the WMO convention). Previously it was calculated over ice below 0 °C, which gave up to about 7 percentage points too high relative humidity in frost. The moisture model still calculates over ice below 0 °C. (results)
