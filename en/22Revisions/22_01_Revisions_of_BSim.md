@@ -16,6 +16,8 @@
 
 *   SimView: *Reg. System Time Step* in the simulation options is greyed out. The setting has had no effect since 2011.
 
+*   SimView: The *Select Systems* list in *ThermalZone Property* shows all systems without scrolling, also at 100 % scaling in Windows.
+
 **8.26.11.25**
 
 *   Tsbi5, relative humidity: The relative humidity in the results (outdoor air and zones) is now calculated over water at all temperatures, as in DMI's and other weather data (the WMO convention). Previously it was calculated over ice below 0 °C, which gave up to about 7 percentage points too high relative humidity in frost. The moisture model still calculates over ice below 0 °C. (results)

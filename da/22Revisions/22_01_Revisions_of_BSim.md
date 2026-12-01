@@ -11,6 +11,8 @@
 
 *   SimView: *Reg. System Time Step* under simuleringsvalgene er gjort grå. Indstillingen har ikke haft nogen virkning siden 2011.
 
+*   SimView: Listen *Select Systems* i *ThermalZone Property* viser alle systemer uden at scrolle, også ved 100 % skalering i Windows.
+
 **8.26.11.25**
 
 *   Tsbi5, relativ fugt: Den relative fugt i resultaterne (udeluft og zoner) regnes nu over vand ved alle temperaturer, som i DMI's og andre vejrdata (WMO-konventionen). Tidligere blev den regnet over is under 0 °C, hvilket gav op til ca. 7 procentpoint for høj relativ fugt i frostvejr. Fugtmodellen regner fortsat over is under 0 °C. (resultater)
