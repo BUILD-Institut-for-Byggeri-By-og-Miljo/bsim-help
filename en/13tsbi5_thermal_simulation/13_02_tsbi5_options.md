@@ -47,7 +47,7 @@ It is possible to simulate more than one year with repeated use of the same clim
 
     *   *Solar Rad. Model* is a selection dialog allowing selection of different models for calculating the solar radiation on an inclined surface. This option is not active.
 
-    *   *Reg. System Time Step*: This flag makes it possible to control all systems on a time-step basis instead of an hourly basis. This option is implemented to ensure backwards compatibility with results from old (prior to version 6,11,1,14) simulations.
+    *   *Reg. System Time Step*: This option is currently disabled and shown greyed out. It has had no effect since 2011. It was intended to let BSim control all systems on a time-step basis instead of an hourly basis, to ensure backwards compatibility with results from old (prior to version 6,11,1,14) simulations.
 
 *   *Save in Log*: Groups of parameters to be saved on an hourly basis.
 

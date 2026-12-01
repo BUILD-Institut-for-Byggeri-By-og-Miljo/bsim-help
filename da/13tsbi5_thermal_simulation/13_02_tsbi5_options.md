@@ -45,7 +45,7 @@ Fanebladet *Options* indeholder forskellige valg for opsætning af den simulerin
 
     *   *Solar Rad. Model*: Viser navnet på den model der benyttes til beregning af solindfald på hældende flader. Denne funktion er ikke aktiv.
 
-    *   *Reg. System Time Step*: Ved at sætte dette flag er det muligt at vælge at BSim regulerer alle systemer på tidsskridt-niveau i stedet for på time-niveau. Denne option er implementeret for at sikre bagud-kompatibilitet med resultater fra tidligere (før version 6,11,1,14) simuleringer.
+    *   *Reg. System Time Step*: Indstillingen er i øjeblikket deaktiveret og vises gråt. Den har ikke haft nogen virkning siden 2011. Den var tiltænkt at lade BSim regulere alle systemer på tidsskridt-niveau i stedet for på time-niveau for at sikre bagud-kompatibilitet med resultater fra tidligere (før version 6,11,1,14) simuleringer.
 
 *   Save in Log: Grupper af parametre, der skal gemmes på timebasis,
 
