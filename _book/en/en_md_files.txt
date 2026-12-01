@@ -170,8 +170,8 @@ C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Getting_started_with_BSim
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Getting_started_with_BSim\Example_3.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Getting_started_with_BSim\Tutorial.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Revisions\Revisions_of_BSim.md
-C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Revisions\Building_model_updates.md
-C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Revisions\Revisions_of_the_help_text.md
+C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Revisions\22_02_Building_model_updates.md
+C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Revisions\22_03_Revisions_of_the_help_text.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Internet\Join_the_debate_and_information_forum.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\PackCalc_Cooling.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Heating_control.md
@@ -240,7 +240,7 @@ C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Parameters_
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Risk_of_condensation.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Default_values.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Description.md
-C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Revisions_of_BSim2000.md
+C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\24_69_Revisions_of_BSim2000.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Natural_Ventilation.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\tsbi5_Natural_Ventilation_options.md
 C:\Users\halfd\OneDrive\Dokumenter\GitHub\bsim-help\en\Miscellaneous\Windoor_Systems.md
