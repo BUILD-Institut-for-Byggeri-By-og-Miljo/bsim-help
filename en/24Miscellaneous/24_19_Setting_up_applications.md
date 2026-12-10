@@ -4,7 +4,7 @@
 It is possible to add favorite applications to the general [toolbar](../06BSim_Program_structure/06_05_SimView_Toolbar.md) of BSim through the menu entry *Application* | *Setup*, which opens the dialog shown below.
 
 <figure id="center_img">
-<img src="./assets/menu_application.jpg" alt="Dialog (Application Config) for adding programs to the BSim toolbar.">
+<img src="./assets/AplicationConfig.jpg" alt="Dialog (Application Config) for adding programs to the BSim toolbar.">
 <figcaption>Dialog (Application Config) for adding programs to the BSim toolbar.</figcaption>
 </figure>
 
