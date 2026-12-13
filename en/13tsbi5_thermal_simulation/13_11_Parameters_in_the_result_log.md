@@ -42,7 +42,7 @@ These parameters are **only** accessible in the results log if a tick mark has b
 | *ExtTmp* | Outdoor (dry bulb) air temperature, °C. |
 | *HumRatio* | Outdoor humidity ratio, kg/kg. |
 | *NormRad* | Direct solar radiation at normal incidence, kW/m². |
-| *SkyTemp* | Sky temperature, °C. |
+| *SkyTmp* | Sky temperature, °C. |
 | *SunAz* | Solar azimuth measured from North (North = 0°), positive towards East (East = 90°), deg. |
 | *SunH* | Solar height angle (Zenith = 90°), deg. |
 | *WindDir* | Wind direction (North = 0°), deg. |
@@ -75,7 +75,7 @@ These parameters are **only** accessible in the result log if a tick mark has be
 | *Top* | Operative (experienced) indoor temperature at the end of the hour (average of Ti and Tmrt), °C. |
 | *TopMean* | Operative (experience) indoor temperature, mean over the hour (average of Ti and Tmrt), °C. |
 | *TotIllum*<sup>M</sup> | Total illuminance from daylight and artificial lighting in a chosen reference point of a plane, lux. |
-| *Tzfloor* | Air temperature at floor level, calculated using the *Cappa model*, °C. |
+| *TzFloor* | Air temperature at floor level, calculated using the *Cappa model*, °C. |
 | *TzInlet* | The average inlet air temperature used in the *Cappa model*, °C. |
 | *TzReturn* | Exhaust air temperature under the ceiling calculated using the *Cappa model*, °C. |
 
@@ -208,7 +208,7 @@ These parameters are **only** accessible in the results log if a tick mark has b
 | *WaterTempMean* | Average water temperature in a water based heating/cooling system (WaterTempSupply + WaterTemp for the last time-step of the hour), °C. |
 | *WaterTempSupply* | Water temperature at entry point to the construction, °C. |
 | *qCon1* & *qCon2* | Convective contribution on surface 1 respectively 2 of the construction, W/m². (Can be exported as boundary conditions for CFD programs). *qCon* is positive if the thermal zone gains energy. *qCon* is not calculated for face sides facing outdoors. |
-| *qHeat* | Energy emitted inside constructions from floor heating systems, kWh. |
+| *qHeatCool* | Energy emitted inside constructions from floor heating systems, kWh. |
 | *qRad1* & *qRad2* | Long-wave radiative contribution on face 1 and 2 of constructions from all radiative sources (equipment, heating, cooling, people, lighting and sun through WinDoors) of the thermal zone, W/m². *qRad* is positive if the surface gains energy. |
 | *qPvGross* *) | Electrical yield from solar cells integrated in the construction <u>without</u> considering reduction because of shading, kW. The parameter will <u>only</u> be shown if the construction contains solar cells <u>and</u> the result log from the PV simulation in *SimPV* is open via the *Open New Model* function on the *Parameters* tab in *tsbi5*. The results file from the PV simulation has the same name as the model followed by *"#pv"*. |
 | *qPvNet* *) | Electrical yield from solar cells integrated in the construction, kW. The parameter will <u>only</u> be shown if the construction contains solar cells <u>and</u> the result log from the PV simulation in *SimPV* is open via the *Open New Model* function on the *Parameters* tab in *tsbi5*. The results file from the PV simulation has the same name as the model followed by *"#pv"*.|
