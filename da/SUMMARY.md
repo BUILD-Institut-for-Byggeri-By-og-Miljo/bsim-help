@@ -133,6 +133,7 @@
 * [Natkøling, Ventilation](11Systems/11_24_Ventilation_Night_Cooling_Control.md)
 * [Rumtemperaturregulering, Ventilation](11Systems/11_25_Ventilation_Zone_Temperature_control.md)
 * [VAV-regulering, Ventilation](11Systems/11_26_Ventilation_VAV_control.md)
+* [VAV2-regulering, Ventilation](11Systems/11_29_Ventilation_VAV2_control.md)
 * [NvCool-regulering, Ventilation](11Systems/11_27_NvCool_regulation_ventilation.md)
 * [Recirkulation, Ventilation](11Systems/11_28_Ventilation_Recirculation.md)
 
@@ -156,7 +157,7 @@
 * [tsbi5 - Options](13tsbi5_thermal_simulation/13_02_tsbi5_options.md)
 * [Konvertering af vejrdata til tsbi5](13tsbi5_thermal_simulation/13_03_Converting_weather_data_for_tsbi5.md)
 * [tsbi5 - Simulation](13tsbi5_thermal_simulation/13_04_tsbi5_simulation.md)
-* [tsbi5 batch](13tsbi5_thermal_simulation/13_05_tsbi5_Batch.md)
+<!--* [tsbi5 Batch](13tsbi5_thermal_simulation/13_05_tsbi5_Batch.md) -->
 * [tsbi5 - Eksport til tsbi3](13tsbi5_thermal_simulation/13_06_tsbi5_Exporting_to_tsbi3.md)
 * [tsbi5 - HeatBalance](13tsbi5_thermal_simulation/13_07_tsbi5_HeatBalance.md)
 * [tsbi5 - Parameters](13tsbi5_thermal_simulation/13_08_tsbi5_Parameters.md)

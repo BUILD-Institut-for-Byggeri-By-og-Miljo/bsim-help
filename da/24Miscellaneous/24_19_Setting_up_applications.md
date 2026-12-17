@@ -6,7 +6,7 @@
 Det er muligt at tilføje egne applikationer til BSims generelle [værktøjsbjælke](../06BSim_Program_structure/06_05_SimView_Toolbar.md) gennem indgangen *Application* | *Setup*, som åbner følgende dialog.
 
 <figure id="center_img">
-<img src="./assets/ApplicationConfig.jpg" alt="Dialog (Application Config) for tilføjelse af programmer til BSim værktøjsbjælken.">
+<img src="./assets/AplicationConfig.jpg" alt="Dialog (Application Config) for tilføjelse af programmer til BSim værktøjsbjælken.">
 <figcaption>Dialog (Application Config) for tilføjelse af programmer til BSim værktøjsbjælken.</figcaption>
 </figure>
 

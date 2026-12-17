@@ -1,8 +1,9 @@
 <link rel="stylesheet" href="../style.css">
 
 # Parametre i resultatloggen
-
+<div id="gray_background">
 De værdier som vises i resultatloggen er et øjebliksbillede af forholdene i det sidste tidsskridt (ved timens slutning) i hver time, med mindre andet er angivet for den enkelte parameter.
+</div>
 
 <br>
 
@@ -47,7 +48,7 @@ Disse parametre er **kun** tilgængelige i resultatloggen hvis der er sat "hak" 
 | *HumRatio* | Absolut fugtindhold i udeluften, kg/kg tør luft |
 | *NormRad* | Direkte solindfald ved vinkelret indstråling, kW/m² |
 | *RelHumid* | Relativ fugtighed i udeluften, % |
-| *SkyTemp* | Himmeltemperatur, °C |
+| *SkyTmp* | Himmeltemperatur, °C |
 | *SunAz* | Solens position regnet fra nord (nord = 0°) og positiv mod øst (øst = 90°), grader |
 | *SunH* | Solhøjde i forhold til vandret (zenit = 90°), grader |
 | *WindDir* | Vindretning (nord = 0°), grader |
@@ -80,7 +81,7 @@ Disse parametre er **kun** tilgængelige i resultatloggen hvis der er sat "hak" 
 | *Top* | Operativ (oplevet) indetemperatur ved udgangen af timen (middelværdien af Ti og Tmrt), °C. |
 | *TopMean* | Operativ indetemperatur, middelværdi over timen, °C. |
 | *TotIllum* <sup>M</sup> | Total illuminans fra dags- og kunstlys i et valgt referencepunkt i en plan, lux. |
-| *Tzfloor* | Lufttemperaturen ved gulvet beregnet efter *Kappa-modellen*, °C |
+| *TzFloor* | Lufttemperaturen ved gulvet beregnet efter *Kappa-modellen*, °C |
 | *TzInlet* | Den gennemsnitlige indblæsningstemperatur for *Kappa-modellen*, °C. |
 | *TzReturn* | Udsugningstemperaturen ved loftet beregnet efter *Kappa-modellen*, °C. |
 
@@ -218,18 +219,18 @@ Disse parametre er **kun** tilgængelige i resultatloggen hvis der er sat "hak" 
 | *WaterTempSupply*        | Temperaturen af vandet i et gulvvarme/kølesystem ved indløb til slangerne i konstruktionen, °C                                                                           |
 | *NyDuct*                 | Luftskifttal i det yderste luftlag i konstruktionen, 1/s.                                                                                                                |
 | *qCon1* & *qCon2*        | Konvektive bidrag på side 1 hhv. 2 af en konstruktion, W/m² (Kan overføres som randbetingelse til CFD-program). qCon er positiv når den termiske zone tilføres energi. <br> qCon beregnes ikke for den side af en flade der vender mod det fri.  |
-| *qHeat*                  | Energi afsat inde i konstruktioner fra gulvvarme, kWh.                                                                                                                   |
+| *qHeatCool*                  | Energi afsat inde i konstruktioner fra gulvvarme, kWh.                                                                                                                   |
 | *qRad1* & *qRad2*        | Strålingsbidrag fra alle (udstyr, opvarmning, køling, personer, belysning og solstråling gennem WinDoors) strålingskilder i zonen på side 1 hhv. 2 af konstruktionen, , W/m². qRad er positiv når fladen tilføres energi.    |
 | *qPvGross* *)               | Ydelsen fra solceller integreret i konstruktionen <u>uden</u> lignende reduktion på grund af skygger, kW.                                                                       |
 |                          | Parameteren vises <u>kun</u> hvis fladen indeholder solceller <u>og</u> resultatfilen fra simulering af solceller er åbnet via *Open New Model* på Parameters fanebladet i *tsbi5*. Resultatfilen fra simuleringen af solceller har samme navn som modellen efterfulgt af "*#pv*".        |
 | *qPvNet* *)                 | Ydelsen fra solceller integreret i konstruktionen, kW.                                                                                                                   |
 |                          | Parameteren vises <u>kun</u> hvis fladen indeholder solceller <u>og</u> resultatfilen fra simulering af solceller er åbnet via *Open New Model* på Parameters fanebladet i *tsbi5*. Resultatfilen fra simuleringen af solceller har samme navn som modellen efterfulgt af "*#pv*".        |
-| *RSurfr1* & *RSurfr2*    | Den kombinerede (stråling og konvektion) overgangsmodstand for fladen, m²K/W.                                                                                           |
+| *RSurf1* & *RSurf2*    | Den kombinerede (stråling og konvektion) overgangsmodstand for fladen, m²K/W.                                                                                           |
 |                          | Hvis der regnes med langbølget strålingsudveksling vil strålingsmodstandene variere; i modsat fald vil BSim benytte de værdier som er defineret for den enkelte flade - evt. [standardværdier]() hvis intet andet er givet.   |
 | *SensorTmp*              | Er temperaturen for sensoren placeret i en konstruktion med gulvvarme, °C.                                                                                               |
 | *SkyRad <sup>M</sup>*                | Diffus solstråling på overflader der vender mod det fri, kW/m²                                                                                                           |
 | *SurfMoist1* & *SurfMoist2* | Fugtindhold i materialerne ved side 1 hhv. 2 af konstruktionen, kg/kg.                                                                                               |
-| *SurfTemp1* & *SurfTemp2*   | Overfladetemperatur på side 1 (vender normalt mod den termiske zone hvor konstruktionen er oprettet) hhv. på side 2 af konstruktionen, °C                             |
+| *SurfTmp1* & *SurfTemp2*   | Overfladetemperatur på side 1 (vender normalt mod den termiske zone hvor konstruktionen er oprettet) hhv. på side 2 af konstruktionen, °C                             |
 | *T02, T03, ...*          | Temperaturen i knudepunkterne gennem konstruktionen, °C.                                                                                                                 |
 | *MC01, MC02, ...* *)       | Fugtindhold i knudepunkterne gennem konstruktionen, kg/kg.                                                                                                               |
 | *RH01, RH02, ...*  *)      | Relativt fugtindhold i knudepunkterne gennem konstruktionen, -.                                                                                                          |
