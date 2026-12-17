@@ -1410,7 +1410,20 @@
             
         </li>
     
-        <li class="chapter " data-level="8.27" data-path="../Systems/NvCool_regulation_ventilation.html">
+        <li class="chapter " data-level="8.27" data-path="../Systems/Ventilation_VAV2_control.html">
+            
+                <a href="../Systems/Ventilation_VAV2_control.html">
+            
+                    
+                    VAV2-regulering, Ventilation
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="8.28" data-path="../Systems/NvCool_regulation_ventilation.html">
             
                 <a href="../Systems/NvCool_regulation_ventilation.html">
             
@@ -1423,7 +1436,7 @@
             
         </li>
     
-        <li class="chapter " data-level="8.28" data-path="../Systems/Ventilation_Recirculation.html">
+        <li class="chapter " data-level="8.29" data-path="../Systems/Ventilation_Recirculation.html">
             
                 <a href="../Systems/Ventilation_Recirculation.html">
             
@@ -1593,20 +1606,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.5" data-path="tsbi5_Batch.html">
-            
-                <a href="tsbi5_Batch.html">
-            
-                    
-                    tsbi5 batch
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="10.6" data-path="tsbi5_Exporting_to_tsbi3.html">
+        <li class="chapter " data-level="10.5" data-path="tsbi5_Exporting_to_tsbi3.html">
             
                 <a href="tsbi5_Exporting_to_tsbi3.html">
             
@@ -1619,7 +1619,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.7" data-path="tsbi5_HeatBalance.html">
+        <li class="chapter " data-level="10.6" data-path="tsbi5_HeatBalance.html">
             
                 <a href="tsbi5_HeatBalance.html">
             
@@ -1632,7 +1632,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.8" data-path="tsbi5_Parameters.html">
+        <li class="chapter " data-level="10.7" data-path="tsbi5_Parameters.html">
             
                 <a href="tsbi5_Parameters.html">
             
@@ -1645,7 +1645,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.9" data-path="tsbi5_Tables.html">
+        <li class="chapter " data-level="10.8" data-path="tsbi5_Tables.html">
             
                 <a href="tsbi5_Tables.html">
             
@@ -1658,7 +1658,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.10" data-path="tsbi5_Exporting_to_CFD_program.html">
+        <li class="chapter " data-level="10.9" data-path="tsbi5_Exporting_to_CFD_program.html">
             
                 <a href="tsbi5_Exporting_to_CFD_program.html">
             
@@ -1671,7 +1671,7 @@
             
         </li>
     
-        <li class="chapter active" data-level="10.11" data-path="Parameters_in_the_result_log.html">
+        <li class="chapter active" data-level="10.10" data-path="Parameters_in_the_result_log.html">
             
                 <a href="Parameters_in_the_result_log.html">
             
@@ -1684,7 +1684,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.12" data-path="Modifying_the_graphical_presentation_of_results.html">
+        <li class="chapter " data-level="10.11" data-path="Modifying_the_graphical_presentation_of_results.html">
             
                 <a href="Modifying_the_graphical_presentation_of_results.html">
             
@@ -1697,7 +1697,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.13" data-path="Chart_Designer.html">
+        <li class="chapter " data-level="10.12" data-path="Chart_Designer.html">
             
                 <a href="Chart_Designer.html">
             
@@ -1710,7 +1710,7 @@
             
         </li>
     
-        <li class="chapter " data-level="10.14" data-path="Chart_Wizard.html">
+        <li class="chapter " data-level="10.13" data-path="Chart_Wizard.html">
             
                 <a href="Chart_Wizard.html">
             
@@ -3462,7 +3462,10 @@
                                 <link rel="stylesheet" href="../style.css"></link>
 
 <h1 id="parametre-i-resultatloggen">Parametre i resultatloggen</h1>
-<p>De værdier som vises i resultatloggen er et øjebliksbillede af forholdene i det sidste tidsskridt (ved timens slutning) i hver time, med mindre andet er angivet for den enkelte parameter.</p>
+<div id="gray_background">
+De værdier som vises i resultatloggen er et øjebliksbillede af forholdene i det sidste tidsskridt (ved timens slutning) i hver time, med mindre andet er angivet for den enkelte parameter.
+</div>
+
 <p><br></br></p>
 <p>Middelværdier for timen er markeret med et "M" efter parameternavnet, fx <em>AdjacSun<sup>M </sup></em>.</p>
 <ul>
@@ -3533,7 +3536,7 @@
 <td>Relativ fugtighed i udeluften, %</td>
 </tr>
 <tr>
-<td><em>SkyTemp</em></td>
+<td><em>SkyTmp</em></td>
 <td>Himmeltemperatur, °C</td>
 </tr>
 <tr>
@@ -3625,7 +3628,7 @@
 <td>Total illuminans fra dags- og kunstlys i et valgt referencepunkt i en plan, lux.</td>
 </tr>
 <tr>
-<td><em>Tzfloor</em></td>
+<td><em>TzFloor</em></td>
 <td>Lufttemperaturen ved gulvet beregnet efter <em>Kappa-modellen</em>, °C</td>
 </tr>
 <tr>
@@ -3966,7 +3969,7 @@
 <td>Konvektive bidrag på side 1 hhv. 2 af en konstruktion, W/m² (Kan overføres som randbetingelse til CFD-program). qCon er positiv når den termiske zone tilføres energi. <br></br> qCon beregnes ikke for den side af en flade der vender mod det fri.</td>
 </tr>
 <tr>
-<td><em>qHeat</em></td>
+<td><em>qHeatCool</em></td>
 <td>Energi afsat inde i konstruktioner fra gulvvarme, kWh.</td>
 </tr>
 <tr>
@@ -3990,7 +3993,7 @@
 <td>Parameteren vises <u>kun</u> hvis fladen indeholder solceller <u>og</u> resultatfilen fra simulering af solceller er åbnet via <em>Open New Model</em> på Parameters fanebladet i <em>tsbi5</em>. Resultatfilen fra simuleringen af solceller har samme navn som modellen efterfulgt af "<em>#pv</em>".</td>
 </tr>
 <tr>
-<td><em>RSurfr1</em> &amp; <em>RSurfr2</em></td>
+<td><em>RSurf1</em> &amp; <em>RSurf2</em></td>
 <td>Den kombinerede (stråling og konvektion) overgangsmodstand for fladen, m²K/W.</td>
 </tr>
 <tr>
@@ -4010,7 +4013,7 @@
 <td>Fugtindhold i materialerne ved side 1 hhv. 2 af konstruktionen, kg/kg.</td>
 </tr>
 <tr>
-<td><em>SurfTemp1</em> &amp; <em>SurfTemp2</em></td>
+<td><em>SurfTmp1</em> &amp; <em>SurfTemp2</em></td>
 <td>Overfladetemperatur på side 1 (vender normalt mod den termiske zone hvor konstruktionen er oprettet) hhv. på side 2 af konstruktionen, °C</td>
 </tr>
 <tr>
@@ -4154,7 +4157,7 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Parametre i resultatloggen","level":"10.11","depth":1,"next":{"title":"Ændring af den grafiske afbildning af resultater","level":"10.12","depth":1,"path":"tsbi5_thermal_simulation/Modifying_the_graphical_presentation_of_results.md","ref":"tsbi5_thermal_simulation/Modifying_the_graphical_presentation_of_results.md","articles":[]},"previous":{"title":"tsbi5 - Eksport til CFD program","level":"10.10","depth":1,"path":"tsbi5_thermal_simulation/tsbi5_Exporting_to_CFD_program.md","ref":"tsbi5_thermal_simulation/tsbi5_Exporting_to_CFD_program.md","articles":[]},"dir":"ltr"},"config":{"plugins":["-lunr","-search","search-pro","remove-honkit-footer","language-picker","mathjax-fix","head-append","category-accordion","page-toc"],"styles":{"website":"styles.css"},"pluginsConfig":{"mathjax-fix":{},"language-picker":{"grid-columns":3},"head-append":{"code":["<SCRIPTTAG>window.MathJax = { tex: { inlineMath: [['\\\\(','\\\\)'],['$','$']], displayMath: [['\\\\[','\\\\]'],['$$','$$']], packages: {'[+]': ['ams','textmacros']}, processEscapes: true }, options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };</SCRIPTTAG>","<SCRIPTTAG>(function(){var l=document.querySelector('link[rel=\"stylesheet\"][href$=\"gitbook/style.css\"]');var base=l?l.getAttribute('href').replace(/gitbook\\/style\\.css$/,''):'./';var root=new URL(base||'./',document.baseURI).toString();var s=document.createElement('script');s.id='MathJax-script';s.async=false;s.src=root+'mathjax/es5/tex-chtml-full.js';document.head.appendChild(s);})();</SCRIPTTAG>","<SCRIPTTAG>(function(){function cleanNBSP(root){var t=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null,false);var n;while((n=t.nextNode())){if(n.nodeValue.indexOf('\\u00A0')!==-1){n.nodeValue=n.nodeValue.replace(/\\u00A0/g,' ');}}}function ts(){if(window.MathJax&&window.MathJax.typesetPromise){cleanNBSP(document.body);return window.MathJax.typesetPromise();}}function bind(){if(window.gitbook&&gitbook.events){gitbook.events.bind('page.change',ts);}document.addEventListener('DOMContentLoaded',ts);}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',bind);}else{bind();}})();</SCRIPTTAG>","<SCRIPTTAG>document.addEventListener('DOMContentLoaded',function(){var l=document.createElement('link');l.rel='stylesheet';l.href=new URL('styles.css', document.baseURI).toString();document.head.appendChild(l);});</SCRIPTTAG>"]},"search-pro":{},"page-toc":{},"remove-honkit-footer":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"category-accordion":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"language":"da","gitbook":"*"},"file":{"path":"tsbi5_thermal_simulation/Parameters_in_the_result_log.md","mtime":"2026-12-17T09:37:01.237Z","type":"markdown"},"gitbook":{"version":"6.0.3","time":"2026-12-17T10:17:42.408Z"},"basePath":"..","book":{"language":"da"}});
+            gitbook.page.hasChanged({"page":{"title":"Parametre i resultatloggen","level":"10.10","depth":1,"next":{"title":"Ændring af den grafiske afbildning af resultater","level":"10.11","depth":1,"path":"tsbi5_thermal_simulation/Modifying_the_graphical_presentation_of_results.md","ref":"tsbi5_thermal_simulation/Modifying_the_graphical_presentation_of_results.md","articles":[]},"previous":{"title":"tsbi5 - Eksport til CFD program","level":"10.9","depth":1,"path":"tsbi5_thermal_simulation/tsbi5_Exporting_to_CFD_program.md","ref":"tsbi5_thermal_simulation/tsbi5_Exporting_to_CFD_program.md","articles":[]},"dir":"ltr"},"config":{"plugins":["-lunr","-search","search-pro","remove-honkit-footer","language-picker","mathjax-fix","head-append","category-accordion","page-toc"],"styles":{"website":"styles.css"},"pluginsConfig":{"mathjax-fix":{},"language-picker":{"grid-columns":3},"head-append":{"code":["<SCRIPTTAG>window.MathJax = { tex: { inlineMath: [['\\\\(','\\\\)'],['$','$']], displayMath: [['\\\\[','\\\\]'],['$$','$$']], packages: {'[+]': ['ams','textmacros']}, processEscapes: true }, options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] } };</SCRIPTTAG>","<SCRIPTTAG>(function(){var l=document.querySelector('link[rel=\"stylesheet\"][href$=\"gitbook/style.css\"]');var base=l?l.getAttribute('href').replace(/gitbook\\/style\\.css$/,''):'./';var root=new URL(base||'./',document.baseURI).toString();var s=document.createElement('script');s.id='MathJax-script';s.async=false;s.src=root+'mathjax/es5/tex-chtml-full.js';document.head.appendChild(s);})();</SCRIPTTAG>","<SCRIPTTAG>(function(){function cleanNBSP(root){var t=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null,false);var n;while((n=t.nextNode())){if(n.nodeValue.indexOf('\\u00A0')!==-1){n.nodeValue=n.nodeValue.replace(/\\u00A0/g,' ');}}}function ts(){if(window.MathJax&&window.MathJax.typesetPromise){cleanNBSP(document.body);return window.MathJax.typesetPromise();}}function bind(){if(window.gitbook&&gitbook.events){gitbook.events.bind('page.change',ts);}document.addEventListener('DOMContentLoaded',ts);}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',bind);}else{bind();}})();</SCRIPTTAG>","<SCRIPTTAG>document.addEventListener('DOMContentLoaded',function(){var l=document.createElement('link');l.rel='stylesheet';l.href=new URL('styles.css', document.baseURI).toString();document.head.appendChild(l);});</SCRIPTTAG>"]},"search-pro":{},"page-toc":{},"remove-honkit-footer":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"category-accordion":{},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"language":"da","gitbook":"*"},"file":{"path":"tsbi5_thermal_simulation/Parameters_in_the_result_log.md","mtime":"2026-12-17T10:29:57.716Z","type":"markdown"},"gitbook":{"version":"6.0.3","time":"2026-12-17T10:48:28.466Z"},"basePath":"..","book":{"language":"da"}});
         });
     </script>
 </div>
