@@ -13,7 +13,7 @@ The dialog contains a range of information, some of which depends on the current
 
 
 
-* At the top, to the right of the icon, the currently running version of BSim is displayed. The version number, here 8.26.11.18, refers directly to the date on which the current update was generated and should be interpreted as: BSim version 8, year 2026, November 18. It is possible to check whether the latest version is installed by visiting the BSim website at www.bsim.dk.
+* At the top, to the right of the icon, the currently running version of BSim is displayed. The version number, here 8.26.11.18, refers directly to the date on which the current update was generated and should be interpreted as: BSim version 8, year 2026, November 18. Whether the latest version is installed can be checked under *Help* | *BSim on the Web* | *Check for new update*.
 
 
 * Immediately below is an information section containing details about BUILD, Department of the Built Environment at Aalborg University, including contact information.
