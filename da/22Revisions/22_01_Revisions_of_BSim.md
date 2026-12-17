@@ -13,6 +13,8 @@
 
 *   Tsbi5, fugt: Det bundne vand i konstruktionerne indgår nu i varmekapaciteten: c<sub>p</sub> = c<sub>p0</sub> + u·c<sub>w</sub> med c<sub>w</sub> = 4180 J/kgK. Kun flydende vand regnes med. Uden fugtberegning er resultaterne uændrede. (resultater)
 
+*   Tsbi5, fugt: Vandindholdet i konstruktionens overflader (første og sidste *MC*-kolonne) følger nu overfladens relative fugt via materialets sorptionskurver med hysterese. Tidligere blev værdien kopieret fra nabonoden, så den på ydersider lå næsten fast hele året. Kun disse to resultatkolonner ændres; temperaturer, relativ fugt og det indre vandindhold er uændrede. (resultater)
+
 *   Tsbi5, resultater: Resultaterne for hvert tidsskridt kan gemmes i *&lt;model&gt;_steps.txt* med *Save Time Step Results* på fanebladet *General* under tsbi5 options. Der kan vælges en parameterliste, så kun dens parametre kommer med. Resultatloggen med timeværdier er uændret.
 
 *   Tsbi5, resultater: Nye resultatkolonner på konstruktioner: *HeatFlux1*/*HeatFlux2* (W/m²) og *MoistureFlux1*/*MoistureFlux2* (g/m²h) er varme- og fugtstrømmen gennem overfladerne, positiv fra side 1 mod side 2.

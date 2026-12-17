@@ -18,6 +18,8 @@
 
 *   Tsbi5, moisture: The bound water in the constructions is now included in the heat capacity: c<sub>p</sub> = c<sub>p0</sub> + u·c<sub>w</sub> with c<sub>w</sub> = 4180 J/kgK. Only liquid water is included. Without the moisture calculation, the results are unchanged. (results)
 
+*   Tsbi5, moisture: The moisture content at the surfaces of a construction (the first and last *MC* column) now follows the surface relative humidity through the material's sorption curves with hysteresis. Previously the value was copied from the neighbouring node, so on outer surfaces it stayed almost constant all year. Only these two result columns change; temperatures, relative humidity and the inner moisture contents are unchanged. (results)
+
 *   Tsbi5, results: The results for every time step can be saved in *&lt;model&gt;_steps.txt* with *Save Time Step Results* on the *General* tab under tsbi5 options. A parameter list can be selected, so that only its parameters are included. The result log with hourly values is unchanged.
 
 *   Tsbi5, results: New result columns on constructions: *HeatFlux1*/*HeatFlux2* (W/m²) and *MoistureFlux1*/*MoistureFlux2* (g/m²h) are the heat and moisture flux through the surfaces, positive from side 1 towards side 2.

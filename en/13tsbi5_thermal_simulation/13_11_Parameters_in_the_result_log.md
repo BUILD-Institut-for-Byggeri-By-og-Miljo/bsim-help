@@ -220,7 +220,7 @@ These parameters are **only** accessible in the results log if a tick mark has b
 | *SurfMoist1* & *SurfMoist2* | Moisture content in surface 1 and 2 of constructions, kg/kg. |
 | *SurfTmp1* & *SurfTmp2* | Surface temperature on face 1 (normally facing the thermal zone which first defined the surface) respectively surface temperature on surface no. 2, °C. |
 | *T02, T03, …* | The temperature in nodes through the constructions, °C. |
-| *MC01, MC02, …* *) | Moisture content in nodes through constructions, kg/kg. |
+| *MC01, MC02, …* *) | Moisture content in nodes through constructions, kg/kg. The first and last values are the surface moisture contents, which follow the surface relative humidity. |
 | *RH01, RH02, …* *) | Relative moisture content in nodes through constructions, –. |
 
 Parameters marked with *) <u>only</u> occur if the simulation has been performed using the moisture model or the module for calculation of electric yield from solar cells.

@@ -232,7 +232,7 @@ Disse parametre er **kun** tilgængelige i resultatloggen hvis der er sat "hak" 
 | *SurfMoist1* & *SurfMoist2* | Fugtindhold i materialerne ved side 1 hhv. 2 af konstruktionen, kg/kg.                                                                                               |
 | *SurfTmp1* & *SurfTemp2*   | Overfladetemperatur på side 1 (vender normalt mod den termiske zone hvor konstruktionen er oprettet) hhv. på side 2 af konstruktionen, °C                             |
 | *T02, T03, ...*          | Temperaturen i knudepunkterne gennem konstruktionen, °C.                                                                                                                 |
-| *MC01, MC02, ...* *)       | Fugtindhold i knudepunkterne gennem konstruktionen, kg/kg.                                                                                                               |
+| *MC01, MC02, ...* *)       | Fugtindhold i knudepunkterne gennem konstruktionen, kg/kg. Første og sidste værdi er overfladernes fugtindhold, som følger overfladens relative fugt.                                                                                                               |
 | *RH01, RH02, ...*  *)      | Relativt fugtindhold i knudepunkterne gennem konstruktionen, -.                                                                                                          |
 
 Parametre markeret med *) optræder <u>kun</u> hvis der er gennemført en simulering med den udvidede fugtmodel eller model for beregning af solceller i BSim.
