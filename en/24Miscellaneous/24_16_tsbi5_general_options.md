@@ -29,6 +29,23 @@ Stabilization before simulation
 *   *Max Iterations*: Indicates the maximum number of iterations/days to carry out in advance of the real (saved results) simulation. The simulation starts when the stabilization criteria for the temperature or the maximum number of initial iterations has been reached.
 
 <br>
+Time Step Results
+
+*   *Save Time Step Results*: When the box is ticked, the results for every time step are saved in the file *&lt;model&gt;_steps.txt* in the same folder as the model. The ordinary result log with hourly values is not changed.
+
+*   *Parameter List*: Selects which parameters are included in the file. The list contains the parameter lists of the model and, at the top, *(All results)*. With *(All results)*, or if none of the parameters of the list are in the result log, all parameters of the result log are included. The groups in the result log are selected under *Save in Log* on the [*Options* tab](../13tsbi5_thermal_simulation/13_02_tsbi5_options.md).
+
+The file *&lt;model&gt;_steps.txt* is a tab-separated text file with one row per time step:
+
+*   The first columns are *Year*, *Month*, *Day*, *Hour* and *Step* (the number of the time step within the hour). They are followed by one column per parameter, with the name, object and unit of the parameter in the header.
+
+*   The decimal separator is a point, and the values are in the same units as on the [*Tables* tab](../13tsbi5_thermal_simulation/13_09_tsbi5_Tables.md).
+
+*   Parameters that are only calculated at the end of the hour have an empty field.
+
+*   For parameters that are means or sums over the hour in the result log, the mean of the time steps of the hour equals the hourly value. For instantaneous values, the value in the last time step of the hour equals the hourly value.
+
+<br>
 Diffuse Solar Radiation Transmittance
 
-*   *Fraction*: Gives the fraction of diffuse radiation entering a thermal zone through WinDoors facing the ambient, which can be transferred to another thermal zone via internal WinDoors and openings. If "0" (zero) is given, the diffuse radiation will be distributed according to the individual area of the WinDoor/Opening compared to the total internal wall area.
+*   The *Fraction* field was removed from the tab in version 8.26.11.25. The distribution of diffuse solar radiation through internal windows depends only on the model.

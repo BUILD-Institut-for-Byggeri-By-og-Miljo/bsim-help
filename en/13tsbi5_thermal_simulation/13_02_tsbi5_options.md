@@ -41,13 +41,13 @@ It is possible to simulate more than one year with repeated use of the same clim
 
     *   *Thermal Bridge*: Indicates that U-values will be corrected according to the difference between internal and external surface area of faces to enable simulation of [thermal bridges](../24Miscellaneous/24_63_Geometric_Thermal_Bridges.md).
 
-    *   *Time steps (/h)*: Number of time steps per hour. If the number of time steps is less than required to obtain a stable simulation, a warning will be shown and a recommended number of time steps is shown. Especially in connection with advanced simulation of moisture transport in the constructions, it is important to ensure that the right number of time steps are used!
+    *   *Time steps (/h)*: Number of time steps per hour (2-4096). If the number of time steps is less than required to obtain a stable simulation, a warning will be shown and a recommended number of time steps is shown. Especially in connection with advanced simulation of moisture transport in the constructions, it is important to ensure that the right number of time steps are used!
 
     *   *Layer thick*: Maximum thickness of subdivision of material layers, used in conjunction with moisture transport simulations.
 
     *   *Solar Rad. Model* is a selection dialog allowing selection of different models for calculating the solar radiation on an inclined surface. This option is not active.
 
-    *   *Reg. System Time Step*: This option is currently disabled and shown greyed out. It has had no effect since 2011. It was intended to let BSim control all systems on a time-step basis instead of an hourly basis, to ensure backwards compatibility with results from old (prior to version 6,11,1,14) simulations.
+    *   *Reg. System Time Step*: With this flag, BSim chooses in every time step whether the systems of the zone heat, cool or do neither. Without the flag, the choice is made once per half hour and stays fixed for the rest of the half hour. The flag can change the results for zones with thermostat-controlled heating or cooling.
 
 *   *Save in Log*: Groups of parameters to be saved on an hourly basis.
 

@@ -89,6 +89,8 @@ In the simulations the full (geometrical) area of the opening is used.
 
 *   *Afrac:* The fraction of the actual window area that can be opened. If *Afrac* = 0 the window cannot be opened, and can thus not contribute to the natural ventilation of the thermal zone.
 
+    If a thermal zone with natural ventilation has no windows or openings to the outside that can be opened, *Check* gives the warning *Natural Ventilation: no openable windows or openings in the thermal zone* on the zone in [*ModelList*](../09SimView/09_11_Model_information.md). The warning does not stop the simulation. When running without a user interface (BSimCLI), it is written to the log.
+
     *   The sketch at the right illustrates BSim's perception of the opening and the input data.
 
 *   *Ka:* This [parameter](../20The_Mathematical_Basis/20_15_Parameters_for_Natural_Ventilation.md) is being used for calculation of the penetration depth of outside air in a room and thus the part of the ceiling that is directly influenced by outdoor air entering the room through a opening.

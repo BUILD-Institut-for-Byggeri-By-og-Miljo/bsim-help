@@ -10,6 +10,46 @@
 
 <br>
 
+**8.26.12.17**
+
+*   Tsbi5, *Reg. System Time Step*: The option now works and can be selected again in the simulation options. When it is switched on, BSim chooses in every time step whether the systems of the zone heat, cool or do neither, instead of once per half hour. This can change the results for zones with thermostat-controlled heating or cooling. Without the option, the results are unchanged. The item under 8.26.12.1 about the setting being greyed out no longer applies. (results)
+
+*   Tsbi5, moisture and latent heat: When moisture and latent heat are switched on, the air flow through a construction with filtration is now calculated correctly in the temperature calculation of the construction. Previously the heat flow of the air was about 1200 times too small, and each node was coupled to the wrong neighbour. (results)
+
+*   Tsbi5, moisture: The bound water in the constructions is now included in the heat capacity: c<sub>p</sub> = c<sub>p0</sub> + u·c<sub>w</sub> with c<sub>w</sub> = 4180 J/kgK. Only liquid water is included. Without the moisture calculation, the results are unchanged. (results)
+
+*   Tsbi5, results: The results for every time step can be saved in *&lt;model&gt;_steps.txt* with *Save Time Step Results* on the *General* tab under tsbi5 options. A parameter list can be selected, so that only its parameters are included. The result log with hourly values is unchanged.
+
+*   Tsbi5, results: New result columns on constructions: *HeatFlux1*/*HeatFlux2* (W/m²) and *MoistureFlux1*/*MoistureFlux2* (g/m²h) are the heat and moisture flux through the surfaces, positive from side 1 towards side 2.
+
+*   Tsbi5, natural ventilation: If a zone with natural ventilation has no windows or openings that can be opened, a warning is given. Previously the zone was simulated without a message, and the natural ventilation had no effect.
+
+*   Tsbi5, result log: *Save in Log* works with more than 32767 parameters and with log files over 2 GB. Log files with at most 32767 parameters have the same format as before. A log file with more parameters cannot be opened in older versions.
+
+*   SimView: Changes on the *Options* tab under tsbi5 are included when the model is saved while the tab is active. If only an option has been changed, BSim asks whether to save the changes when the model is closed.
+
+*   SimView: *Reg. System Time Step* and *Multizone Model (beta)* are remembered separately. Previously one tick could set the other on models without saved simulation options.
+
+*   SimView: On the *Parameters* tab under tsbi5, all ticked parameters are included in *Parameter List*, also with quick clicks, and the page no longer flickers on clicks.
+
+*   SimView: *Edit > Property* (Alt+Enter) opens the element selected in the tree. Previously another element could be opened.
+
+*   SimView: The context menu in the tree opens at the mouse, also when BSim is on a screen to the left of or above the main screen. Clicks in *ModelList*, in the profile list of the system pages and in the layer list of the moisture page also hit the right line.
+
+*   SimView: The warning about *Min Inlet Temp* and *Max Inlet Temp* on the *VAVCtrl* and *VAV2Ctrl* tabs is only shown on *Apply* or *OK*, and only when the system has a VAV control. Previously it appeared at every change of tab.
+
+*   SimView: The *VAV2Ctrl* tab is no longer marked "(BETA)".
+
+*   SimView, small corrections in the user interface: The full text *Multizone Model (beta)* is shown in the simulation options. The group boxes in the heat pump dialog no longer overlap. A drop-down list no longer flashes up when switching between the *ZoneTempCtrl* and *NightCoolCtrl* tabs. The icon of the construction under a surface in the tree shows whether the surface has a construction.
+
+*   BSimCLI: If tsbi5 recommends more time steps, BSimCLI automatically continues with the recommended number up to 4096 (previously below 256) and writes this to the log. Above 4096, the run stops with a message that names the construction.
+
+*   BSimCLI: Only the building being simulated is checked for a *Site* and a readable weather file. Another building in the model with a missing weather file no longer gives exit code 31.
+
+*   BSimCLI: If the model's own database is found, so that the given `--database` is not used, this is written to the log.
+
+*   BSimCLI and BSimBatch: Options bit 32768 saves the results for every time step in *&lt;model&gt;_steps.txt*. The columns are taken from `--params` or the selected parameter list.
+
 **8.26.12.1**
 
 *   Weather data: *Climate\Danmark_2025.dry* has been replaced by *Climate\Danmark_DRY2025_2026-12-01.dry* without a time shift. DMI's hourly values already apply to the hour in Danish normal time, so the one-hour shift in 8.26.11.18 added an extra hour. The file now matches what BSim's EPW import gives from DMI's EPW file. The name gives the area, the dataset and the conversion date. The example models use the new file. *Danmark_2025.dry* is no longer included, so models that use it must have the new file selected. (results)

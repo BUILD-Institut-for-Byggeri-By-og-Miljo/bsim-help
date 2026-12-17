@@ -39,13 +39,13 @@ Fanebladet *Options* indeholder forskellige valg for opsætning af den simulerin
 
     *   *Thermal Bridge*: Angiver at der skal justeres for geometriske [kuldebroer](../24Miscellaneous/24_63_Geometric_Thermal_Bridges.md) under simuleringerne.
 
-    *   *Time steps (/h)*: Antallet af tidsskridt pr. time. Hvis antallet er mindre end hvad der kræves for at opnå en stabil simulering advares der herom og der anbefales et antal tidsstep som vil give en stabil simulering.<div id="gray_background"> Især i forbindelse med avanceret simulering af fugttransport i konstruktionerne er det vigtigt at sikre det rette antal tidsskridt!</div>
+    *   *Time steps (/h)*: Antallet af tidsskridt pr. time (2-4096). Hvis antallet er mindre end hvad der kræves for at opnå en stabil simulering advares der herom og der anbefales et antal tidsstep som vil give en stabil simulering.<div id="gray_background"> Især i forbindelse med avanceret simulering af fugttransport i konstruktionerne er det vigtigt at sikre det rette antal tidsskridt!</div>
 
     *   *Layer thick (m)*: Makimumtykkelsen (i meter) for afstanden mellem knudepunkterne hvor temperaturen (og fugtigheden) beregnes i konstruktionerne (har især betydning ved simulering af fugttransport).
 
     *   *Solar Rad. Model*: Viser navnet på den model der benyttes til beregning af solindfald på hældende flader. Denne funktion er ikke aktiv.
 
-    *   *Reg. System Time Step*: Indstillingen er i øjeblikket deaktiveret og vises gråt. Den har ikke haft nogen virkning siden 2011. Den var tiltænkt at lade BSim regulere alle systemer på tidsskridt-niveau i stedet for på time-niveau for at sikre bagud-kompatibilitet med resultater fra tidligere (før version 6,11,1,14) simuleringer.
+    *   *Reg. System Time Step*: Med dette flag vælger BSim i hvert tidsskridt, om zonens systemer skal varme, køle eller ingen af delene. Uden flaget træffes valget én gang pr. halvtime og ligger fast resten af halvtimen. Flaget kan ændre resultaterne for zoner med termostatstyret varme eller køl.
 
 *   Save in Log: Grupper af parametre, der skal gemmes på timebasis,
 

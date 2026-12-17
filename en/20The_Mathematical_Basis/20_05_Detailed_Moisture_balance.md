@@ -291,6 +291,24 @@ $$ (\Delta t)_{max} \min\limits_{all \; control \; volumes} \left(1.25 \frac{\rh
 
 *   Vapour permeability in the over-hygroscopic region is described in the same way as vapour permeability as a function of RH, but now as a function of moisture content of the material. Thus, also a table for this should be made for every material.
 
+<div id="gray_background">
+
+*Heat capacity of moist materials (BSim 8.26.12.17 and later)*
+
+When the moisture calculation is switched on, the water bound in the material is included in the heat capacity of each control volume in the thermal calculation. The heat capacity is updated after every moisture time step:
+
+$$ c_p = c_{p0} + u \, c_w $$
+
+where:
+
+*c<sub>p0</sub>                        is the specific heat capacity of the dry material, J/(kg K)*   
+*u                                  is the moisture content (mass of moisture per mass of dry material), kg/kg*   
+*c<sub>w</sub>                         is the specific heat capacity of liquid water, 4180 J/(kg K).*
+
+Only liquid water is included. Ice and vapour are not included.
+
+</div>
+
 *Special conditions for running the program with the moisture model*
 
 *   Initial moisture content. The user specifies the initial moisture content, or the initial RH, for all layers of all constructions. It is possible to enter a default RH for the equilibrium relative humidity of all layers at the beginning of the calculation.

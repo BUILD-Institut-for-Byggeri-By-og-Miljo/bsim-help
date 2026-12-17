@@ -211,6 +211,8 @@ Disse parametre er **kun** tilgængelige i resultatloggen hvis der er sat "hak" 
 | *CondRisk2 <sup>M</sup>*             | Indikator for [kondensrisiko]() på den side, der vender væk fra den termiske zone. -.                                                                                       |
 | *DirRad <sup>M</sup>*                | Direkte solstråling på overflader der vender mod det fri, kW/m².                                                                                                          |
 | *GroundRad <sup>M</sup>*             | Solstråling reflekteret fra jorden og andre omgivelser til flader der vender mod det fri, kW/m².                                                                         |
+| *HeatFlux1* & *HeatFlux2* | Varmestrøm gennem overfladen på side 1 hhv. 2 af konstruktionen, W/m². Positiv i retningen fra side 1 mod side 2. Øjebliksværdi fra timens sidste tidsskridt. |
+| *MoistureFlux1* & *MoistureFlux2* | Fugtstrøm gennem overfladen på side 1 hhv. 2 af konstruktionen, g/m²h. Positiv i retningen fra side 1 mod side 2. Øjebliksværdi fra timens sidste tidsskridt. Er 0, når fugtberegningen ikke er slået til. |
 | *Filtration*             | Luftstrømmen gennem utætheder i konstruktionen, m/s.                                                                                                                     |
 | *WaterTempMean*          | Middel-vandtemperaturen i et vandbaseret gulvvarme/kølesystem (WaterTempSupply + Water Temp i timens sidste tidsskridt), °C                                             |
 | *WaterTempSupply*        | Temperaturen af vandet i et gulvvarme/kølesystem ved indløb til slangerne i konstruktionen, °C                                                                           |

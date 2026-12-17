@@ -21,6 +21,8 @@ Begyndelsestemperaturen af alle konstruktioner angives i feltet *Temp*.
 
 Begyndelsesrelativt fugtindhold angives i feltet *RH*, som anvendes for alle konstruktioner, med mindre andet er valgt, som beskrevet ovenfor.
 
+Når fugtberegningen er slået til, indgår det bundne vand i konstruktionernes varmekapacitet i den termiske beregning: c<sub>p</sub> = c<sub>p0</sub> + u·c<sub>w</sub>, hvor c<sub>p0</sub> er det tørre materiales specifikke varmekapacitet, u er fugtindholdet (kg/kg) og c<sub>w</sub> = 4180 J/kgK er vands specifikke varmekapacitet. Kun flydende vand regnes med. Se også [Detailed moisture balance](../20The_Mathematical_Basis/20_05_Detailed_Moisture_balance.md).
+
  <br>
 
 Se også:

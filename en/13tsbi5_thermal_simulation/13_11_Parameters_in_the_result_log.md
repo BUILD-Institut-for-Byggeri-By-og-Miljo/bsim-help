@@ -203,6 +203,8 @@ These parameters are **only** accessible in the results log if a tick mark has b
 | *CondRisk2* <sup>M</sup> | Indicator for [risk of condensation](../24Miscellaneous/24_66_Risk_of_condensation.md) at the surface facing away from the thermal zone, –. |
 | *DirRad* <sup>M</sup> | Direct solar irradiation (on side facing outdoors), kW/m². |
 | *GroundRad* <sup>M</sup> | Solar irradiation reflected from ground and surroundings, kW/m². |
+| *HeatFlux1* & *HeatFlux2* | Heat flux through the surface on side 1 and 2 of the construction, W/m². Positive in the direction from side 1 towards side 2. Instantaneous value from the last time step of the hour. |
+| *MoistureFlux1* & *MoistureFlux2* | Moisture flux through the surface on side 1 and 2 of the construction, g/m²h. Positive in the direction from side 1 towards side 2. Instantaneous value from the last time step of the hour. It is 0 when the moisture calculation is not switched on. |
 | *NyDuct* | Wind speed in ventilated, vertical crevice inside the construction, m/s. |
 | *Filtration* | Air-flow through leakages in the construction, m<sup>3</sup>/s. |
 | *WaterTempMean* | Average water temperature in a water based heating/cooling system (WaterTempSupply + WaterTemp for the last time-step of the hour), °C. |

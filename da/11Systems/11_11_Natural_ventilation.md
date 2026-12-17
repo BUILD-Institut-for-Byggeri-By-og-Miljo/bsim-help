@@ -110,6 +110,8 @@ I simuleringerne benyttes det fulde (geometriske) areal af åbningen.
 
 *   *Afrac:* Andelen af det aktuelle vindues totale areal som kan åbnes. Hvis *Afrac* = 0 kan vinduet ikke åbnes, og kan således ikke bidrage til naturlig ventilation af den termiske zone.
 
+    Har en termisk zone med naturlig ventilation ingen vinduer eller åbninger mod det fri, der kan åbnes, giver *Check* advarslen *Natural Ventilation: no openable windows or openings in the thermal zone* på zonen i [*ModelList*](../09SimView/09_11_Model_information.md). Advarslen stopper ikke simuleringen. Ved kørsel uden brugerflade (BSimCLI) skrives den i loggen.
+
 *   *Ka:* [Koefficienten](../20The_Mathematical_Basis/20_15_Parameters_for_Natural_Ventilation.md) bruges i forbindelse med bestemmelse af størrelsen af det areal hvor der er tvungen strømning og udetemperatur i modsætning til resten af loftet hvor der er fri strømning/konvektion og indetemperatur.
 
 Som vindtrykkoefficienter - der afhænger af åbningernes orientering og vindens retning - anvendes værdierne angivet i [Anvisning 202, Appendiks A, side 109-110](../20The_Mathematical_Basis/20_28_Literature.md).

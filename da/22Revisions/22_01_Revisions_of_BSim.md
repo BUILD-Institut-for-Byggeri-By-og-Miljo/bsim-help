@@ -5,6 +5,46 @@
 
 *Informationer på denne side er primært ment som en dokumentation af de ændringer som er sket med programmet for udviklerne, men kan også bruges til bedre at forstå forskelle i resultatet opnået med forskellige versioner af programmet.*
 
+**8.26.12.17**
+
+*   Tsbi5, *Reg. System Time Step*: Optionen virker nu og kan vælges igen under simuleringsvalgene. Når den er slået til, vælger BSim i hvert tidsskridt, om zonens systemer skal varme, køle eller ingen af delene, i stedet for én gang pr. halvtime. Det kan ændre resultaterne for zoner med termostatstyret varme eller køl. Uden optionen er resultaterne uændrede. Punktet under 8.26.12.1 om, at indstillingen er grå, gælder ikke længere. (resultater)
+
+*   Tsbi5, fugt og latent varme: Når fugt og latent varme er slået til, regnes luftstrømmen gennem en konstruktion med filtration nu rigtigt i konstruktionens temperaturberegning. Tidligere var luftens varmestrøm ca. 1200 gange for lille, og hver knude var koblet til den forkerte nabo. (resultater)
+
+*   Tsbi5, fugt: Det bundne vand i konstruktionerne indgår nu i varmekapaciteten: c<sub>p</sub> = c<sub>p0</sub> + u·c<sub>w</sub> med c<sub>w</sub> = 4180 J/kgK. Kun flydende vand regnes med. Uden fugtberegning er resultaterne uændrede. (resultater)
+
+*   Tsbi5, resultater: Resultaterne for hvert tidsskridt kan gemmes i *&lt;model&gt;_steps.txt* med *Save Time Step Results* på fanebladet *General* under tsbi5 options. Der kan vælges en parameterliste, så kun dens parametre kommer med. Resultatloggen med timeværdier er uændret.
+
+*   Tsbi5, resultater: Nye resultatkolonner på konstruktioner: *HeatFlux1*/*HeatFlux2* (W/m²) og *MoistureFlux1*/*MoistureFlux2* (g/m²h) er varme- og fugtstrømmen gennem overfladerne, positiv fra side 1 mod side 2.
+
+*   Tsbi5, naturlig ventilation: Har en zone med naturlig ventilation ingen vinduer eller åbninger, der kan åbnes, gives der en advarsel. Tidligere blev zonen simuleret uden besked, og den naturlige ventilation virkede ikke.
+
+*   Tsbi5, resultatlog: *Save in Log* virker med mere end 32767 parametre og med logfiler over 2 GB. Logfiler med højst 32767 parametre har samme format som før. En logfil med flere parametre kan ikke åbnes i ældre versioner.
+
+*   SimView: Ændringer på fanebladet *Options* under tsbi5 kommer med, når modellen gemmes, mens fanebladet er aktivt. Er kun en option ændret, spørger BSim, om ændringerne skal gemmes, når modellen lukkes.
+
+*   SimView: *Reg. System Time Step* og *Multizone Model (beta)* huskes hver for sig. Tidligere kunne det ene flueben sætte det andet på modeller uden gemte simuleringsvalg.
+
+*   SimView: På fanebladet *Parameters* under tsbi5 kommer alle afkrydsede parametre med i *Parameter List*, også ved hurtige klik, og siden blinker ikke længere ved klik.
+
+*   SimView: *Edit > Property* (Alt+Enter) åbner det element, der er markeret i træet. Tidligere kunne et andet element blive åbnet.
+
+*   SimView: Højrekliksmenuen i træet åbner ved musen, også når BSim står på en skærm til venstre for eller over hovedskærmen. Klik i *ModelList*, i systemsidernes profilliste og i fugtsidens lagliste rammer også den rigtige linje.
+
+*   SimView: Advarslen om *Min Inlet Temp* og *Max Inlet Temp* på fanerne *VAVCtrl* og *VAV2Ctrl* vises først ved *Apply* eller *OK* og kun, når systemet har en VAV-regulering. Tidligere kom den ved hvert faneskift.
+
+*   SimView: Fanen *VAV2Ctrl* er ikke længere mærket "(BETA)".
+
+*   SimView, små rettelser i brugerfladen: Hele teksten *Multizone Model (beta)* vises i simuleringsvalgene. Gruppeboksene i varmepumpedialogen overlapper ikke længere. En dropdown-liste blinker ikke længere op ved skift mellem fanerne *ZoneTempCtrl* og *NightCoolCtrl*. Ikonet for opbygningen under en flade i træet viser, om fladen har en opbygning.
+
+*   BSimCLI: Anbefaler tsbi5 flere tidsskridt, fortsætter BSimCLI automatisk med det anbefalede antal op til 4096 (tidligere under 256) og skriver det i loggen. Over 4096 stopper kørslen med en besked, der nævner konstruktionen.
+
+*   BSimCLI: Kun den bygning, der simuleres, tjekkes for *Site* og læsbar vejrfil. En anden bygning i modellen med en manglende vejrfil giver ikke længere exitkode 31.
+
+*   BSimCLI: Findes modellens egen database, så den angivne `--database` ikke bruges, skrives det i loggen.
+
+*   BSimCLI og BSimBatch: Options-bit 32768 gemmer resultaterne for hvert tidsskridt i *&lt;model&gt;_steps.txt*. Kolonnerne tages fra `--params` eller den valgte parameterliste.
+
 **8.26.12.1**
 
 *   Vejrdata: *Climate\Danmark_2025.dry* er erstattet af *Climate\Danmark_DRY2025_2026-12-01.dry* uden tidsforskydning. DMI's timeværdier gælder allerede for timen i dansk normaltid, så forskydningen på én time i 8.26.11.18 lagde en ekstra time til. Filen svarer nu til det, BSims EPW-import giver ud fra DMI's EPW-fil. Navnet angiver område, datasæt og konverteringsdato. Eksempelmodellerne bruger den nye fil. *Danmark_2025.dry* følger ikke længere med, så modeller, der bruger den, skal have valgt den nye fil. (resultater)

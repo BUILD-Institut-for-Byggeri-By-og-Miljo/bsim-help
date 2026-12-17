@@ -22,6 +22,8 @@ The initial temperature of all constructions is given in the *Temp* field.
 
 The initial relative humidity is given in the *RH* field. This value is used for all constructions, unless another value is given, as described above.
 
+When the moisture calculation is switched on, the bound water is included in the heat capacity of the constructions in the thermal calculation: c<sub>p</sub> = c<sub>p0</sub> + u·c<sub>w</sub>, where c<sub>p0</sub> is the specific heat capacity of the dry material, u is the moisture content (kg/kg) and c<sub>w</sub> = 4180 J/kgK is the specific heat capacity of water. Only liquid water is included. See also [Detailed moisture balance](../20The_Mathematical_Basis/20_05_Detailed_Moisture_balance.md).
+
 
 See also:
 *   [Tab *Options* ](../13tsbi5_thermal_simulation/13_02_tsbi5_options.md)
